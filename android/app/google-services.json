@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "983879878022",
+    "project_id": "tallersystem",
+    "storage_bucket": "tallersystem.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:983879878022:android:f610cb69647a55f848d807",
+        "android_client_info": {
+          "package_name": "com.example.taller_sistema"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCvTxoVNXzw85EPf8tduGr8DwspP47muoQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
